@@ -14,14 +14,14 @@ Release:	0.%{beta}.1
 %define qttarballdir qtcanvas3d-everywhere-src-%{version}-%{beta}
 Source0:	http://download.qt.io/development_releases/qt/%(echo %{version}|cut -d. -f1-2)/%{version}-%(echo %{beta} |sed -e "s,1$,,")/submodules/%{qttarballdir}.tar.xz
 %else
-Release:	2
+Release:	3
 %define qttarballdir qtcanvas3d-everywhere-src-%{version}
 Source0:	http://download.qt.io/official_releases/qt/%(echo %{version}|cut -d. -f1-2)/%{version}/submodules/%{qttarballdir}.tar.xz
 %endif
 Source1:	qt5-qtcanvas3d.rpmlintrc
 
 License:	LGPLv2 with exceptions or GPLv3 with exceptions
-Url:		https://www.qt.io
+Url:		https://www.qt.io/
 Group:		Development/KDE and Qt
 
 BuildRequires:	qmake5 >= %{version}
